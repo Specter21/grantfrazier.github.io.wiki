@@ -5,8 +5,8 @@ The primary purpose of this assignment was to ensure that our Cordova environmen
 [Link to Video Demostration](https://youtu.be/bxK-diSCKDY)
 
 # Screenshots
-![Android Device Emulator with Button]( grantfrazier.github.io/mobileApp_development_assignment2_screenshots/device_wtih_button.png )
+![Android Device Emulator with Button]( https://github.com/Specter21/grantfrazier.github.io/mobileApp_development_assignment2_screenshots/device_wtih_button.png )
 
-![Android Device Emulator with Alert Message]( grantfrazier.github.io/mobileApp_development_assignment2_screenshots/device_with_alert.png )
+![Android Device Emulator with Alert Message]( https://github.com/Specter21/grantfrazier.github.io/mobileApp_development_assignment2_screenshots/device_with_alert.png )
 
-![Android Device Console Output]( grantfrazier.github.io/mobileApp_development_assignment2_screenshots/android_console_output.png )
+![Android Device Console Output]( https://github.com/Specter21/grantfrazier.github.io/mobileApp_development_assignment2_screenshots/android_console_output.png )
