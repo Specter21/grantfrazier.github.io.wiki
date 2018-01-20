@@ -9,4 +9,4 @@ The primary purpose of this assignment was to ensure that our Cordova environmen
 
 ![Android Device Emulator with Alert Message]( https://github.com/Specter21/grantfrazier.github.io/mobileApp_development_assignment2_screenshots/device_with_alert.png )
 
-![Android Device Console Output]( https://github.com/Specter21/grantfrazier.github.io/mobileApp_development_assignment2_screenshots/android_console_output.png )
+![Android Device Console Output]( https://github.com/Specter21/grantfrazier.github.io/blob/master/mobileApp_development_assignment2_screenshots/android_console_output.png )
