@@ -17,7 +17,7 @@ Android Device Console Output
 ![Android Device Console Output]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%202/mobileApp_development_assignment2_screenshots/android_console_output.png )
 
 # Notes and Instructions
-1. Download and unzip the .zip file at the link above.
+1. Download and unzip the .zip file.
 2. Using a terminal, change to the directory of the unzipped Cordova project and enter the command "cordova run android"
 3. Find the button on the device emulator that says "Information"
 4. Click this item to display the alert message
