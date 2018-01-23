@@ -4,6 +4,7 @@ In this assignment, I was instructed to create an application that displayed ima
 These are the main functions of the app and it will now be visualized below in a video demonstration and screenshots.
 
 # Video Demonstration
+[![Link to Video Demonstration]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/video_thumbnail.png )]( https://youtu.be/bxK-diSCKDY )
 
 # Screenshots
 Android Device Emulator on the Landing Page
