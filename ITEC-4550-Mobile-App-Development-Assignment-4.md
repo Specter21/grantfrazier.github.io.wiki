@@ -8,7 +8,7 @@ This project exposed us to how you can add media elements to a Cordova Project.
 
 Device Emulator Home Screen - Observe the custom icon and title
 
-![Android Device Emulator on the Home Screen]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/hbuilding_first_floor.png )
+![Android Device Emulator on the Home Screen]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/home_screen_with_custom_icon.png )
 
 Android Device Emulator on the Landing Page
 
