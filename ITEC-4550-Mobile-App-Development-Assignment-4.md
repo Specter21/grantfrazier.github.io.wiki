@@ -37,6 +37,6 @@ About Page
 * Android Studio
 * Manjaro Linux
 * SimpleScreenRecorder (For video demonstration)
-* Wargo's Cordova Cookbook Tutorial
+* Wargo's Cordova Cookbook Tutorial - 14.1
 * W3 Schools
 * _Apache Cordova 4 Programming_ - John M. Wargo
