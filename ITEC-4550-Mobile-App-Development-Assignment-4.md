@@ -5,30 +5,22 @@ This project exposed us to how you can add media elements to a Cordova Project.
 [![Link to Video Demonstration]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/video_thumbnail.png )]( https://www.youtube.com/watch?v=_oDEuTzVvpA&t=5s )
 
 # Screenshots
+
+Device Emulator Home Screen - Observe the custom icon and title
+
+![Android Device Emulator on the Home Screen]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/hbuilding_first_floor.png )
+
 Android Device Emulator on the Landing Page
 
-![Android Device Emulator with Button]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/hbuilding_home_screen.png )
+![Android Device Emulator with Button]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/landing_screen.png )
 
-H Building - First Floor Map Page
+Lyrics Scrolling in Sync with the Song
 
-![Android Device Emulator with Alert Message]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/hbuilding_first_floor.png )
-
-H Building - Second Floor Map Page
-
-![Android Device Console Output]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/hbuilding_second_floor.png )
-
-H Building - Third Floor Map Page
-
-![Android Device Console Output]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/hbuilding_third_floor.png )
-
-
-GGC Campus Map Page
-
-![Android Device Console Output]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/hbuilding_ggc_campus_map.png )
+![Lyrics Scrolling]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/lyrics_scrolling.png )
 
 About Page
 
-![Android Device Console Output]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%203/mobileApp_development_assignment3_screenshots/hbuilding_about.png )
+![About Screen]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/about_page.png )
 
 # Notes and Instructions
 1. Download and unzip the .zip file.
