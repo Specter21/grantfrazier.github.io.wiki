@@ -26,17 +26,14 @@ About Page
 
 # Notes and Instructions
 1. Download and unzip the .zip file.
-2. Using a terminal, change to the directory of the unzipped Cordova project and enter the command "cordova run android"
-3. On the landing page, play individual songs and sing along with the lyrics as they scroll through.
-4. The control buttons allow you to play, pause, and stop the current song.
-5. Tap the "About" button at the bottom of the screen to observe the about screen.
-5. To navigate back to the landing page, press the back button on the screen or on the device itself.
+2. Open Android Studio and click File -> Open Project -> (Location of the Extracted Project Folder) -> Select the Project File
+3. Press the green run button at the top right of Android Studio
+4. Select the Emulator that you want to deploy the app to
+5. Tap through the various buttons and observe the image at the top of the screen changing to the corresponding map.
+5. To navigate back to the landing page, press the back button on the device itself.
 
 # References and Software Used
-* Apache Cordova 4
 * Android Studio
 * Manjaro Linux
 * SimpleScreenRecorder (For video demonstration)
-* Wargo's Cordova Cookbook Tutorial - 14.1
-* W3 Schools
-* _Apache Cordova 4 Programming_ - John M. Wargo
+* Android Boot Camp for Developers Using Java 3rd Edition by Corinne Hoisington
