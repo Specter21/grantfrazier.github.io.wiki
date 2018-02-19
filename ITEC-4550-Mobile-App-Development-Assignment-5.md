@@ -4,7 +4,7 @@ This project exposed us to how you can add media elements to a Cordova Project. 
 I started out with Wargo's existing code and made adjustments to meet the assignment requirements. See the video and screenshots below for an overview of the apps functionality.
 
 # Video Demonstration
-[![Link to Video Demonstration]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/video_thumbnail.png )]( https://www.youtube.com/watch?v=_oDEuTzVvpA&t=5s )
+[![Link to Video Demonstration]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/video_thumbnail.png )]( https://youtu.be/MREE1n8QKFU )
 
 # Screenshots
 
@@ -14,15 +14,27 @@ Device Emulator Home Screen - Observe the custom icon and title
 
 Android Device Emulator on the Landing Page
 
-![Android Device Emulator with Button]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/landing_screen.png )
+![Android Device Emulator on the Landing Page]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/landing_page.png )
 
-Lyrics Scrolling in Sync with the Song
+Page Displaying the First Floor Map
 
-![Lyrics Scrolling]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/lyrics_scrolling.png )
+![First Floor]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/campus_map.png )
+
+Page Displaying the Second Floor Map
+
+![Second Floor]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/second_floor.png )
+
+Page Displaying the Third Floor Map
+
+![Third Floor]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/third_floor.png )
+
+Campus Map Page
+
+![Campus Map]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/campus_map.png )
 
 About Page
 
-![About Screen]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/about_page.png )
+![About Screen]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/about.png )
 
 # Notes and Instructions
 1. Download and unzip the .zip file.
