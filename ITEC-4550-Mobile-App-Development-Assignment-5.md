@@ -8,10 +8,6 @@ I started out with Wargo's existing code and made adjustments to meet the assign
 
 # Screenshots
 
-Device Emulator Home Screen - Observe the custom icon and title
-
-![Android Device Emulator on the Home Screen]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%204/mobileApp_development_assignment4_screenshots/home_screen_with_custom_icon.png )
-
 Android Device Emulator on the Landing Page
 
 ![Android Device Emulator on the Landing Page]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/landing_page.png )
