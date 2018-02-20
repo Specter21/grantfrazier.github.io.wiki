@@ -14,7 +14,7 @@ Android Device Emulator on the Landing Page
 
 Page Displaying the First Floor Map
 
-![First Floor]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/campus_map.png )
+![First Floor]( https://github.com/Specter21/grantfrazier.github.io/blob/master/MobileAppDevelopment%20-%20Assignment%205/mobileApp_development_assignment5_screenshots/first_floor.png )
 
 Page Displaying the Second Floor Map
 
