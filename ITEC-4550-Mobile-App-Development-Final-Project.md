@@ -6,7 +6,7 @@ This application takes any number of the Pixabay editor's picks images and displ
 Check out the video demonstration below for a complete explanation.
 
 # Video Demonstration
-[Link to Video Demonstration](https://youtu.be/Qoryij-4b2I)
+[Link to Video Demonstration](https://youtu.be/W-8XMGxf5dI)
 
 # References and Software Used
 * Google Cloud Vision API
